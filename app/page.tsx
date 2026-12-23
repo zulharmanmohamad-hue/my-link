@@ -25,7 +25,7 @@ export default function Home() {
           <div className="flex h-24 w-24 items-center justify-center rounded-full border-2 border-[#E50914] bg-neutral-900 text-2xl font-bold">
             YN
           </div>
-          <h1 className="mt-4 text-2xl font-bold">Your Name</h1>
+          <h1 className="mt-4 text-2xl font-bold">Zul</h1>
           <p className="mt-1 text-sm text-neutral-300">Vibe Coder ✨ | Building cool stuff with AI</p>
         </section>
 
